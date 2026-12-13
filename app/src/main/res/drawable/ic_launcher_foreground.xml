@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Frosted iOS Glass Tile -->
+    <path android:pathData="M34,24L74,24A14,14 0,0 1,88 38L88,70A14,14 0,0 1,74 84L34,84A14,14 0,0 1,20 70L20,38A14,14 0,0 1,34 24Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="84"
+                android:endY="84"
+                android:startX="24"
+                android:startY="24"
+                android:type="linear">
+                <item android:color="#33FFFFFF" android:offset="0.0" />
+                <item android:color="#14FFFFFF" android:offset="0.5" />
+                <item android:color="#08FFFFFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Specular Top-Left Rim -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,24.75L74,24.75A13.25,13.25 0,0 1,87.25 38L87.25,70A13.25,13.25 0,0 1,74 83.25L34,83.25A13.25,13.25 0,0 1,20.75 70L20.75,38A13.25,13.25 0,0 1,34 24.75Z"
+        android:strokeWidth="1.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="84"
+                android:endY="82"
+                android:startX="24"
+                android:startY="24"
+                android:type="linear">
+                <item android:color="#80FFFFFF" android:offset="0.0" />
+                <item android:color="#335AC8FA" android:offset="0.6" />
+                <item android:color="#1AFFFFFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Left Unlocked Chain Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M46,64L40,64A10,10 0,0 1,40 44L47,44"
+        android:strokeColor="#F8FAFC"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5.2" />
+
+    <!-- Right Unlocked Chain Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M61,44L68,44A10,10 0,0 1,68 64L62,64"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5.2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="78"
+                android:endY="64"
+                android:startX="58"
+                android:startY="44"
+                android:type="linear">
+                <item android:color="#64D2FF" android:offset="0.0" />
+                <item android:color="#0A84FF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Center Bypass Bolt / Slash -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M48,54L60,54M55.5,49.5L60.5,54L55.5,58.5"
+        android:strokeColor="#64D2FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.4" />
+</vector>
